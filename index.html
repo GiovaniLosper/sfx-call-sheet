@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src data:">
+  <title>SFX Call Sheet</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="app.css">
+</head>
+<body>
+  <header>
+    <div><b>SFX Call Sheet</b><span>Demo with a fictional production. Saved only on this device.</span></div>
+    <div class="tools"><button id="print" class="ghost" type="button">Print</button><button id="reset" class="ghost" type="button">Reset demo</button></div>
+  </header>
+  <p class="notice">A planning aid. It does not replace a risk assessment, your supervisor or on-set safety procedures.</p>
+  <div id="days" class="days" role="group" aria-label="Shoot day"></div>
+  <section class="sheet">
+    <h1 id="title"></h1>
+    <dl id="facts"></dl>
+  </section>
+  <nav class="tabs" aria-label="Section">
+    <button type="button" data-view="scenes">Scenes</button><button type="button" data-view="gear">Gear</button><button type="button" data-view="crew">Crew</button>
+  </nav>
+  <p id="message" role="alert"></p>
+  <main>
+    <section id="scenes" data-panel><h2>Scenes</h2><div id="sceneList"></div></section>
+    <section id="gear" data-panel><h2>Gear</h2>
+      <label class="who">Checking out to<input id="who" maxlength="40" placeholder="Your name" autocomplete="name"></label>
+      <ul id="gearList"></ul></section>
+    <section id="crew" data-panel><h2>Crew</h2><ul id="crewList"></ul></section>
+  </main>
+  <script src="core.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
